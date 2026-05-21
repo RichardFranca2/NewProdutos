@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f6f2ff;
+    background: #0f0a17;
+}
+
+body {
+    margin: 0;
+    padding: 0 16px 32px;
+    background:
+        radial-gradient(circle at top, rgba(121, 49, 255, 0.15), transparent 35%),
+        linear-gradient(180deg, #0f0a17 0%, #09040f 100%);
+}
+
+header {
+    max-width: 980px;
+    margin: 24px auto 12px;
+    text-align: center;
+    color: #f6f2ff;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 2.4rem;
+    letter-spacing: 0.04em;
+}
+
+p {
+    margin: 0;
+    color: #c9b8ff;
+}
+
+main {
+    max-width: 980px;
+    margin: 24px auto;
+}
+
+.panel {
+    background: rgba(22, 10, 45, 0.95);
+    border: 1px solid rgba(180, 125, 255, 0.16);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    margin-bottom: 28px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.35rem;
+    color: #e6dcff;
+}
+
+.form-row {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+    color: #e6dcff;
+}
+
+input[type='text'],
+input[type='number'] {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 18px;
+    border: 1px solid rgba(138, 80, 255, 0.35);
+    background: rgba(20, 10, 40, 0.9);
+    color: #f6f2ff;
+    font-size: 1rem;
+}
+
+input[type='text']:focus,
+input[type='number']:focus {
+    outline: none;
+    border-color: #8c5cff;
+    box-shadow: 0 0 0 4px rgba(140, 92, 255, 0.12);
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #8c5cff, #4b2ed7);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        opacity 0.18s ease;
+}
+
+button.secondary {
+    background: rgba(255, 255, 255, 0.08);
+    color: #d4c6ff;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+button:not(:last-child) {
+    margin-right: 10px;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px rgba(76, 34, 197, 0.25);
+    opacity: 0.98;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #f6f2ff;
+}
+
+thead {
+    background: rgba(80, 39, 165, 0.12);
+}
+
+th,
+td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.message {
+    margin-bottom: 14px;
+    color: #c9b8ff;
+}
+
+@media (min-width: 700px) {
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+    }
+    .button-row {
+        display: flex;
+        gap: 10px;
+    }
+}
